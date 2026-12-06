@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Betting · se ha movido</title>
+  <meta http-equiv="refresh" content="0; url=https://betting-carlos.vercel.app/">
+  <script>
+    // Quita el service worker viejo y sus cachés, y lleva a la dirección nueva.
+    (async function () {
+      try { if ('serviceWorker' in navigator) { const r = await navigator.serviceWorker.getRegistrations(); await Promise.all(r.map(x => x.unregister())); } } catch (e) {}
+      try { if (window.caches) { const k = await caches.keys(); await Promise.all(k.map(x => caches.delete(x))); } } catch (e) {}
+      location.replace('https://betting-carlos.vercel.app/');
+    })();
+  </script>
+</head>
+<body style="font-family:system-ui,sans-serif;text-align:center;padding:40px">
+  <p>Betting se ha movido a <a href="https://betting-carlos.vercel.app/">betting-carlos.vercel.app</a>.</p>
+</body>
+</html>
